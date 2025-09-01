@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "strfuncs.h": "c",
+        "stdlib.h": "c",
+        "stack.h": "c"
+    }
+}
